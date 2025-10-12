@@ -12,10 +12,10 @@ const Hero: React.FC = () => {
         {/* Text Content */}
         <div className="flex flex-col items-center md:items-start text-center md:text-left">
             <div className="animate-fade-in-down">
-                <h1 className="text-5xl md:text-6xl lg:text-7xl font-extrabold text-white tracking-tighter">
+                <h1 className="text-4xl md:text-6xl lg:text-5xl font-extrabold text-white tracking-tighter">
                     {NAME}
                 </h1>
-                <p className="mt-4 text-lg md:text-xl lg:text-2xl text-sky-400 font-medium tracking-wide">
+                <p className="mt-4 text-lg md:text-xl lg:text-1xl text-sky-400 font-medium tracking-wide">
                     {HEADLINE}
                 </p>
             </div>

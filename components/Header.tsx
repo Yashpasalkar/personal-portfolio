@@ -40,9 +40,9 @@ const Header: React.FC = () => {
       <nav className="container mx-auto px-6 md:px-12 lg:px-24">
         <div className="flex items-center justify-between h-16">
           <div className="flex-shrink-0">
-            <a href="#home" onClick={(e) => { e.preventDefault(); window.scrollTo({ top: 0, behavior: 'smooth' });}} className="text-xl font-bold text-white tracking-wider">
+            {/* <a href="#home" onClick={(e) => { e.preventDefault(); window.scrollTo({ top: 0, behavior: 'smooth' });}} className="text-xl font-bold text-white tracking-wider">
               {NAME.split(' ')[0]}
-            </a>
+            </a> */}
           </div>
           <div className="hidden md:block">
             <div className="ml-10 flex items-baseline space-x-4">

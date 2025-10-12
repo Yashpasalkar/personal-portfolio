@@ -70,14 +70,14 @@ export const SKILLS: Skill[] = [
 export const EDUCATION_DATA: Education[] =[ {
   degree: "Master's of Computer Applications (MCA)",
   institution: "Visvesvaraya Technological University, Belagavi",
-  cgpa: "7.1",
+  cgpa: "7.0",
   year: "Year of Passing: 2025"
   
 },
 {
-  degree: "Bachlor's of Computer Applications (MCA)",
+  degree: "Bachlor's of Computer Applications (BCA)",
   institution: "JSS INSTITUTE OF UG AND PG STUDIES, DHARWAD",
-  cgpa: "7.0",
+  cgpa: "6.95",
   year: "Year of Passing: 2023",
 }
 ];
